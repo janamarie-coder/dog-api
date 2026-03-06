@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog Breed Search</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <main class="page">
+        <section class="card form-card">
+            <h1>Dog Breed Search</h1>
+    
+            <form id="dogForm">
+                <label for="breedName">Breed Name</label>
+                <input type="text" id="breedName" name="breedName" placeholder="Enter breed name" />
+    
+                <label for="temperament">Temperament</label>
+                <select id="temperament" name="temperament">
+                    <option value="">-- Select a Temperament --</option>
+                    <option value="Playful">Playful</option>
+                    <option value="Friendly">Friendly</option>
+                    <option value="Loyal">Loyal</option>
+                    <option value="Energetic">Energetic</option>
+                    <option value="Intelligent">Intelligent</option>
+                    <option value="Protective">Protective</option>
+                    <option value="Affectionate">Affectionate</option>
+                </select>
+    
+                <button type="submit">Search</button>
+            </form>
+        </section>
+    
+        <section id="results" class="results"></section>
+    </main>
+<script src="js/script.js"></script>
+</body>
+</html>
